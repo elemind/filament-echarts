@@ -13,7 +13,7 @@
     "license": "MIT",
     "devDependencies": {
         "esbuild": "^0.28.2",
-        "prettier": "^3.10.1"
+        "prettier": "^3.10.3"
     },
     "dependencies": {
         "echarts": "^6.1.0",
